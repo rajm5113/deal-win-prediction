@@ -1,0 +1,201 @@
+account_id,name,industry,segment,region,created_date
+ACC-0001,"Rodriguez, Figueroa and Sanchez",Healthcare,SMB,North,2022-05-17
+ACC-0002,Doyle Ltd,Manufacturing,SMB,West,2024-10-17
+ACC-0003,"Mcclain, Miller and Henderson",Healthcare,Mid-Market,West,2021-03-03
+ACC-0004,Davis and Sons,Healthcare,SMB,West,2024-02-24
+ACC-0005,"Guzman, Hoffman and Baldwin",Manufacturing,Mid-Market,South,2022-03-28
+ACC-0006,"Gardner, Robinson and Lawrence",Hospitality,Mid-Market,West,2025-04-04
+ACC-0007,Blake and Sons,Fintech,Mid-Market,North,2022-07-24
+ACC-0008,"Henderson, Ramirez and Lewis",Fintech,SMB,North,2021-07-29
+ACC-0009,Garcia-James,Healthcare,SMB,North,2025-10-02
+ACC-0010,Abbott-Munoz,Logistics,Mid-Market,West,2025-02-03
+ACC-0011,Blair PLC,Hospitality,Mid-Market,South,2021-06-11
+ACC-0012,Dudley Group,SaaS,Mid-Market,North,2024-03-28
+ACC-0013,Arnold Ltd,Manufacturing,Mid-Market,West,2024-09-16
+ACC-0014,"Mcclure, Ward and Lee",Manufacturing,Mid-Market,West,2025-10-18
+ACC-0015,Williams and Sons,Manufacturing,Enterprise,South,2022-07-24
+ACC-0016,Galloway-Wyatt,Hospitality,Mid-Market,North,2021-11-30
+ACC-0017,James Group,Logistics,SMB,North,2024-12-08
+ACC-0018,"Flowers, Martin and Kelly",Healthcare,Mid-Market,East,2023-12-30
+ACC-0019,"Adams, Zuniga and Wong",Manufacturing,SMB,South,2022-07-07
+ACC-0020,"Reid, Ferguson and Sanchez",Manufacturing,Mid-Market,West,2022-04-15
+ACC-0021,Gray-Mayo,Retail,Mid-Market,South,2022-07-03
+ACC-0022,"Watts, Robinson and Nguyen",Healthcare,SMB,North,2022-03-12
+ACC-0023,Perez Inc,Hospitality,SMB,South,2021-10-20
+ACC-0024,Morales-Jones,SaaS,SMB,North,2025-03-10
+ACC-0025,"Walter, Edwards and Rios",Education,Enterprise,South,2023-01-12
+ACC-0026,Wilkerson-Day,Manufacturing,Enterprise,East,2023-11-10
+ACC-0027,Baker and Sons,Hospitality,SMB,West,2025-10-30
+ACC-0028,"Hoffman, Baker and Richards",Healthcare,SMB,East,2025-06-11
+ACC-0029,"Ross, Robinson and Bright",Education,Mid-Market,South,2023-02-21
+ACC-0030,"Snyder, Campos and Callahan",Hospitality,Mid-Market,West,2024-10-25
+ACC-0031,Burton Ltd,Healthcare,Mid-Market,North,2025-04-24
+ACC-0032,Carlson-Cruz,Logistics,SMB,South,2021-11-20
+ACC-0033,"Ferrell, Rice and Maddox",Hospitality,SMB,North,2026-06-14
+ACC-0034,Frazier Inc,Fintech,Mid-Market,West,2025-11-18
+ACC-0035,"Dyer, Potter and Mack",SaaS,Mid-Market,East,2021-11-10
+ACC-0036,Rodriguez-Graham,Logistics,Mid-Market,West,2024-05-11
+ACC-0037,Smith-Bowen,Logistics,SMB,West,2026-03-18
+ACC-0038,"Baker, Mason and White",Logistics,Enterprise,North,2022-05-06
+ACC-0039,Harrell LLC,Retail,SMB,West,2021-06-25
+ACC-0040,"Romero, Gonzalez and Brooks",Hospitality,Mid-Market,East,2021-09-20
+ACC-0041,Ryan PLC,Hospitality,Enterprise,East,2022-06-27
+ACC-0042,George Group,Education,Enterprise,East,2024-12-31
+ACC-0043,Rodriguez LLC,SaaS,SMB,North,2023-06-17
+ACC-0044,Allen-Allen,Hospitality,SMB,East,2021-05-12
+ACC-0045,"Arroyo, Miller and Tucker",Logistics,SMB,East,2024-04-20
+ACC-0046,Spence PLC,Manufacturing,SMB,West,2022-04-14
+ACC-0047,Anderson Group,Healthcare,Enterprise,North,2021-05-26
+ACC-0048,"Martin, Rose and Obrien",Manufacturing,SMB,South,2022-03-15
+ACC-0049,Hickman Ltd,Fintech,Mid-Market,South,2022-05-13
+ACC-0050,"Harris, Collins and Carney",Hospitality,Mid-Market,East,2021-07-13
+ACC-0051,"Brooks, Lam and Hayes",Healthcare,Mid-Market,North,2023-05-18
+ACC-0052,Walker LLC,Education,SMB,West,2024-10-11
+ACC-0053,Chapman and Sons,Healthcare,SMB,North,2025-06-28
+ACC-0054,"Robinson, Jones and Welch",Healthcare,SMB,East,2024-01-04
+ACC-0055,Jones Inc,Hospitality,SMB,East,2022-07-25
+ACC-0056,Jones-Young,Hospitality,SMB,West,2023-06-27
+ACC-0057,"Washington, Ryan and Cummings",Healthcare,SMB,West,2026-06-08
+ACC-0058,"Johnston, Sanchez and Kennedy",Healthcare,Enterprise,East,2021-12-07
+ACC-0059,Lee-Davis,Education,SMB,East,2025-11-06
+ACC-0060,Gomez-Jenkins,Education,Enterprise,East,2023-02-16
+ACC-0061,"Brown, Valdez and Lucas",Retail,Enterprise,North,2026-03-13
+ACC-0062,Powell LLC,Hospitality,SMB,South,2021-11-14
+ACC-0063,Wright and Sons,Manufacturing,SMB,West,2024-04-01
+ACC-0064,"West, Henderson and Ramirez",Retail,Mid-Market,West,2021-04-13
+ACC-0065,Baxter Inc,Hospitality,Mid-Market,East,2021-04-27
+ACC-0066,Morton-Chase,Healthcare,Enterprise,West,2024-05-03
+ACC-0067,Williams PLC,Healthcare,Mid-Market,East,2023-04-07
+ACC-0068,Novak and Sons,Healthcare,Enterprise,East,2024-03-31
+ACC-0069,Russell Group,Retail,Mid-Market,South,2024-09-08
+ACC-0070,Hancock Inc,Logistics,Enterprise,East,2024-10-03
+ACC-0071,Gray Group,Logistics,SMB,South,2021-09-26
+ACC-0072,House-Glover,SaaS,SMB,West,2021-01-20
+ACC-0073,Henderson-Bernard,Hospitality,Mid-Market,West,2021-05-31
+ACC-0074,"Stanley, Tucker and Lee",Manufacturing,Mid-Market,East,2026-03-27
+ACC-0075,Novak PLC,Logistics,Enterprise,East,2023-01-27
+ACC-0076,"Daniels, Adkins and Brown",SaaS,SMB,North,2024-06-06
+ACC-0077,"Woods, Calhoun and Schmidt",Retail,Mid-Market,North,2026-03-24
+ACC-0078,Yu Inc,Healthcare,Enterprise,East,2022-06-26
+ACC-0079,Jones Inc,Healthcare,Enterprise,East,2022-07-12
+ACC-0080,"Hensley, Powell and David",SaaS,Mid-Market,North,2022-02-21
+ACC-0081,"Sanchez, Wheeler and Harvey",SaaS,Mid-Market,North,2026-01-29
+ACC-0082,Sandoval-Cunningham,Retail,SMB,South,2025-08-26
+ACC-0083,Donovan-Harris,SaaS,SMB,North,2025-04-29
+ACC-0084,"Edwards, Baker and Anderson",Fintech,Mid-Market,North,2021-11-27
+ACC-0085,"Evans, Stewart and Walton",Hospitality,Mid-Market,South,2024-02-23
+ACC-0086,Smith PLC,Retail,SMB,East,2024-01-23
+ACC-0087,"Ferrell, Jones and Lewis",Retail,Mid-Market,East,2023-05-31
+ACC-0088,Anderson-Bailey,Fintech,SMB,North,2026-01-16
+ACC-0089,Suarez LLC,Retail,Enterprise,East,2024-10-28
+ACC-0090,Moore-Bass,Manufacturing,Mid-Market,North,2025-05-17
+ACC-0091,"Turner, Riggs and Roman",Education,Enterprise,East,2026-03-11
+ACC-0092,"Smith, Montoya and Evans",Manufacturing,Enterprise,East,2025-12-11
+ACC-0093,"Garcia, Humphrey and Baker",Education,SMB,North,2025-05-22
+ACC-0094,Newton and Sons,Education,Mid-Market,East,2022-07-01
+ACC-0095,Campbell-Clark,Fintech,Mid-Market,West,2023-02-23
+ACC-0096,Harris-Walters,Retail,Enterprise,East,2022-02-13
+ACC-0097,Wagner-King,Hospitality,SMB,East,2022-04-02
+ACC-0098,Davis Group,Retail,Mid-Market,South,2022-11-04
+ACC-0099,Williams-Cook,SaaS,Enterprise,North,2022-12-21
+ACC-0100,Walsh LLC,Education,Mid-Market,North,2026-04-08
+ACC-0101,Figueroa PLC,Retail,SMB,North,2022-01-01
+ACC-0102,"Patterson, Smith and Jones",SaaS,SMB,South,2022-12-09
+ACC-0103,"Mckee, Gardner and Davenport",Logistics,SMB,West,2023-02-28
+ACC-0104,"Tran, Jordan and Williams",Manufacturing,SMB,South,2021-01-04
+ACC-0105,Nolan-Flynn,Manufacturing,SMB,West,2026-04-28
+ACC-0106,Nolan and Sons,Logistics,Mid-Market,West,2025-01-14
+ACC-0107,"Wright, Garcia and Deleon",SaaS,Mid-Market,South,2022-10-31
+ACC-0108,Dickson-Brady,Education,Mid-Market,East,2022-01-28
+ACC-0109,Hancock and Sons,Education,Mid-Market,South,2024-10-19
+ACC-0110,Johnson-Doyle,Fintech,Mid-Market,North,2023-04-12
+ACC-0111,Patton-Jenkins,Retail,SMB,East,2023-05-31
+ACC-0112,"Shields, Cochran and Adams",Logistics,SMB,South,2024-10-15
+ACC-0113,"Rodriguez, Brennan and Garrison",Manufacturing,Mid-Market,East,2024-09-11
+ACC-0114,Gonzalez Group,Healthcare,SMB,North,2021-07-11
+ACC-0115,Torres-Pope,Manufacturing,Mid-Market,East,2025-07-10
+ACC-0116,Walker Ltd,Manufacturing,SMB,West,2022-05-17
+ACC-0117,Ross LLC,Hospitality,Mid-Market,West,2023-07-22
+ACC-0118,Rasmussen LLC,Education,Enterprise,East,2025-01-11
+ACC-0119,May-Ross,Education,SMB,East,2021-10-30
+ACC-0120,"Rivera, Johnson and Wiley",Retail,Enterprise,West,2025-05-14
+ACC-0121,White-Estes,Education,SMB,South,2021-04-13
+ACC-0122,Johnson-Carlson,Manufacturing,Enterprise,West,2023-07-24
+ACC-0123,Chandler-Edwards,Fintech,Mid-Market,North,2026-04-30
+ACC-0124,"Joyce, Wilson and Lam",Hospitality,Mid-Market,South,2025-08-29
+ACC-0125,Scott Ltd,Hospitality,Enterprise,South,2023-07-11
+ACC-0126,Smith-Frost,SaaS,Mid-Market,North,2025-04-18
+ACC-0127,"Mcdaniel, Bentley and Mclaughlin",Hospitality,Mid-Market,North,2023-06-20
+ACC-0128,Diaz Inc,Healthcare,Mid-Market,East,2022-07-11
+ACC-0129,"Mccall, Hanson and Alvarado",Logistics,SMB,West,2021-10-11
+ACC-0130,Cortez LLC,Fintech,SMB,East,2024-12-17
+ACC-0131,"Parker, Ortiz and Powell",Manufacturing,SMB,South,2022-11-09
+ACC-0132,Spencer-Lee,Hospitality,SMB,East,2025-09-02
+ACC-0133,"Bentley, Byrd and Orr",Education,SMB,West,2025-10-21
+ACC-0134,"Carroll, Sullivan and Bass",Education,SMB,North,2022-09-04
+ACC-0135,Mitchell-Jordan,Education,Enterprise,South,2024-01-08
+ACC-0136,"Lawson, Morris and Ramos",Manufacturing,SMB,North,2023-06-12
+ACC-0137,"Lewis, Kennedy and Santana",Hospitality,SMB,North,2024-10-01
+ACC-0138,"Jackson, Miller and Robertson",Education,Mid-Market,South,2026-02-27
+ACC-0139,"Harvey, Davis and Crane",Fintech,Enterprise,West,2026-02-01
+ACC-0140,Chambers and Sons,Education,Mid-Market,West,2021-06-21
+ACC-0141,Hernandez Inc,Education,SMB,South,2022-01-08
+ACC-0142,Riggs PLC,Retail,SMB,North,2022-03-10
+ACC-0143,Gibson Ltd,Hospitality,SMB,South,2022-07-24
+ACC-0144,"Lee, Horton and Snyder",Education,SMB,West,2023-08-22
+ACC-0145,Hernandez Ltd,Retail,Mid-Market,West,2026-05-04
+ACC-0146,Stafford Inc,Logistics,SMB,West,2025-05-19
+ACC-0147,Robinson-Brock,Retail,Mid-Market,East,2022-02-13
+ACC-0148,"Holmes, Williams and Wright",Retail,Mid-Market,East,2021-09-16
+ACC-0149,Bryant Group,Hospitality,Mid-Market,East,2023-08-11
+ACC-0150,"Schmidt, Hansen and Stewart",SaaS,Mid-Market,East,2024-05-25
+ACC-0151,Salazar-Ball,Healthcare,Mid-Market,East,2026-05-30
+ACC-0152,"Simmons, Meadows and Griffin",SaaS,SMB,West,2026-03-18
+ACC-0153,Manning Group,SaaS,Mid-Market,South,2023-03-24
+ACC-0154,Green-Wright,Manufacturing,SMB,East,2021-07-28
+ACC-0155,"Ramirez, Strickland and Washington",SaaS,Enterprise,West,2025-06-19
+ACC-0156,Hill Inc,Retail,SMB,South,2024-09-16
+ACC-0157,"Mitchell, Nelson and Flores",Logistics,SMB,North,2021-01-26
+ACC-0158,"Miller, Hernandez and Reyes",Education,Mid-Market,West,2023-06-07
+ACC-0159,Mccarthy Inc,Logistics,Mid-Market,South,2024-12-19
+ACC-0160,Russell-Daniels,Fintech,SMB,North,2024-06-15
+ACC-0161,Brown-Wall,Hospitality,SMB,North,2022-10-23
+ACC-0162,Stein-Silva,Manufacturing,Mid-Market,West,2022-07-26
+ACC-0163,"Smith, Gilmore and Johnston",Hospitality,SMB,South,2024-03-13
+ACC-0164,Smith-Bell,Education,SMB,South,2025-10-09
+ACC-0165,Castaneda-Ashley,Logistics,SMB,East,2022-12-28
+ACC-0166,Medina-Navarro,SaaS,SMB,North,2024-02-13
+ACC-0167,"Hurst, Freeman and Nelson",Retail,Mid-Market,East,2021-06-25
+ACC-0168,Johnson-Rogers,Manufacturing,Mid-Market,South,2024-02-12
+ACC-0169,"Yates, Ramsey and Pittman",Manufacturing,Mid-Market,South,2023-07-07
+ACC-0170,Hooper PLC,Retail,SMB,East,2023-04-09
+ACC-0171,Meadows PLC,Manufacturing,SMB,North,2023-08-28
+ACC-0172,"Alvarado, Miller and Patterson",Logistics,SMB,North,2022-12-22
+ACC-0173,White-Green,Hospitality,SMB,North,2022-04-18
+ACC-0174,Lewis-Murphy,Healthcare,Mid-Market,North,2021-09-02
+ACC-0175,Ramirez-Bean,Fintech,SMB,South,2022-07-21
+ACC-0176,King-Miller,SaaS,Enterprise,East,2022-08-30
+ACC-0177,Curry Inc,Manufacturing,SMB,North,2021-01-29
+ACC-0178,Walker-Jones,Fintech,SMB,West,2024-02-08
+ACC-0179,"Williams, Johnson and Wright",SaaS,Mid-Market,East,2024-07-30
+ACC-0180,Howell and Sons,Hospitality,SMB,West,2024-03-21
+ACC-0181,Wells Inc,SaaS,SMB,South,2022-11-29
+ACC-0182,"Gould, Marshall and Scott",Fintech,Enterprise,North,2026-04-12
+ACC-0183,Jackson-Lawson,Hospitality,SMB,West,2023-04-01
+ACC-0184,"Higgins, Strickland and Martin",Hospitality,SMB,West,2021-11-07
+ACC-0185,Rodriguez-Johnson,Fintech,Mid-Market,North,2021-06-24
+ACC-0186,Johnston-Odonnell,Manufacturing,SMB,South,2024-05-26
+ACC-0187,Sanders-Espinoza,Manufacturing,Mid-Market,South,2023-07-12
+ACC-0188,Vargas Ltd,Hospitality,SMB,South,2022-09-18
+ACC-0189,Garcia LLC,Retail,Mid-Market,West,2026-04-25
+ACC-0190,"Burke, Martinez and Riggs",Manufacturing,Mid-Market,North,2024-09-14
+ACC-0191,Reed Group,Healthcare,SMB,East,2024-02-05
+ACC-0192,"Wood, Hunter and Peterson",Healthcare,SMB,South,2023-07-12
+ACC-0193,Short-Garcia,Hospitality,SMB,East,2022-08-14
+ACC-0194,Reid-Poole,SaaS,Mid-Market,South,2021-05-26
+ACC-0195,"Hernandez, Thompson and Boyd",Manufacturing,Enterprise,East,2023-05-21
+ACC-0196,"Nelson, Morton and Medina",Healthcare,Mid-Market,East,2026-02-04
+ACC-0197,Marshall-Petersen,SaaS,Mid-Market,West,2021-05-03
+ACC-0198,"Adams, Christian and Rivas",Fintech,Mid-Market,North,2023-06-19
+ACC-0199,Ramirez Group,Healthcare,SMB,North,2024-12-04
+ACC-0200,Christensen PLC,Education,Enterprise,South,2023-06-16

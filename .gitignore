@@ -1,0 +1,11 @@
+# scratch / temp
+_docx_extract/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# os
+.DS_Store
+Thumbs.db

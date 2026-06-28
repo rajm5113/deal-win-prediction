@@ -1,0 +1,9 @@
+product_id,name,list_price,recurring
+PRD-01,Payments Pro,24000,True
+PRD-02,Payments Lite,9000,True
+PRD-03,Payroll Core,18000,True
+PRD-04,Payroll Plus,30000,True
+PRD-05,Global Tax Module,12000,True
+PRD-06,Analytics Add-on,6000,True
+PRD-07,Onboarding Service,5000,False
+PRD-08,Premium Support,8000,True
